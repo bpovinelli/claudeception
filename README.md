@@ -33,6 +33,7 @@ No API key needed. No downloads. No setup. Just paste and go.
 ## How it works
 
 The artifact sandbox in claude.ai has built-in access to the Anthropic API — no API key required. Claudeception makes a standard API call with the effort parameter set to whatever you choose. Your claude.ai subscription covers the cost.
+<img width="740" height="811" alt="image" src="https://github.com/user-attachments/assets/9ff48700-3d8f-451b-877f-40599900367d" />
 
 ## Important notes
 
